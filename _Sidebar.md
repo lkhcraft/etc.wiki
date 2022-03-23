@@ -7,4 +7,4 @@
 </details>
 
 -----
-[**\[ 전체보기 \]**](https://github.com/lkhcraft/etc/wiki/pages)
+[**\[ 전체보기 \]**](https://github.com/lkhcraft/etc/wiki/8337286)
